@@ -1,0 +1,32 @@
+{
+  "query": "Comment le champ CRC traite-t-il une somme de poids nulle ?",
+  "mode": "source-grounded-retrieval",
+  "is_neural_generation": false,
+  "results": [
+    {
+      "score": 15.963345103295438,
+      "text": "5. CRC — Champ de résonance contextuelle\nLes poids doivent être non négatifs et normalisés. Pour `Z=Σ_iΣ_j c_i w_i^(j)` : si `Z>0`, normaliser ; si `Z=0`, désactiver le champ CRC ou appliquer un fallback uniforme sur les éléments actifs. L’epsilon est une protection numérique, pas un substitut à la définition du cas nul.\n\nLa confiance entropique est définie pour `m≥2`; pour `m=1`, `c_i=1`. Les vecteurs de probabilité sont normalisés, et `0 log 0` vaut 0 par continuité.",
+      "source_id": "ultimate_proposal_fr",
+      "source_path": "sources/extracted/ARCH_modele_ultime_FR.md",
+      "section": "5. CRC — Champ de résonance contextuelle",
+      "section_index": 5,
+      "text_sha256": "787b9323af739440bd29755a5d299675d49f71c03b8739ffaccfa0a74d0604c3",
+      "split": "train",
+      "answer_type": "verbatim_source_excerpt"
+    },
+    {
+      "score": 14.89603659280067,
+      "text": "Poids globaux et dénominateurs nuls\nPour $Z=\\sum_{u,v}c_u w_u^{(v)}$, si $Z=0$, choisir explicitement un fallback (par exemple poids uniformes sur l'ensemble actif ou absence de champ CRC). Sinon utiliser $\\omega_{i}^{(j)}=c_iw_i^{(j)}/Z$. Un epsilon numérique n'est qu'une régularisation et doit être documenté.",
+      "source_id": "corrected_arch_2_fr",
+      "source_path": "sources/extracted/Arch_2_0_corrige_FR.tex",
+      "section": "Poids globaux et dénominateurs nuls",
+      "section_index": 284,
+      "text_sha256": "a69c1bf156f826a84bedd90c89e0e197a24fc134f2c15cdf783ffe665d206011",
+      "split": "train",
+      "answer_type": "verbatim_source_excerpt"
+    }
+  ],
+  "request_id": "smoke-grounded-crc-20261222",
+  "audit_hash": "a5f219bcc7f38d831c229e91a4a686c0b19c7f943a811290ed1a17bcbdd5c83a",
+  "warning": "Les passages sont des extraits verbatim des documents sources; le score BM25 n'est pas une probabilité."
+}

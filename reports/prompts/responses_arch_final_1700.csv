@@ -1,0 +1,64 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME.","
+\[
+\bett{(}tid{L}\'egine, rnerde révons poctinge conde à sossos porsilu mos,                                                                                 ",arch,0.8,0.9,160,20261222,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,6b14109614b5eef3214a266e5e8234c1555a3da721601b820a16c7c30be41174
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"
+\rans (ludigit{in})
+                                                                                                                                           ",arch,0.8,0.9,160,20261223,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,813e1aa28c08fd86d28728a4080dca3a5357d0548c823f950b34e3d2ac918e56
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,"LH
+\] \text{forget poucité d'igles \]
+
+    \item MDE_ue toxtome omolunit de d'e pratiore nobet raint ent untement ralins,
+                                     ",arch,0.8,0.9,160,20261224,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,a7d1324bf735bf62fe12897a042d9f0922fa5b87d8a0e06ff9a6be94bffe6036
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte.","
+\[
+ \item moRproj vitem \iocompore d'iques.
+
+Codiques,
+
+    \item C_{L_s}\t \n lathon $
+\_ext{(}\bent es stativel{{tastique}
+
+Sinique sokeles conde désésour ",arch,0.8,0.9,160,20261225,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,f557c08bf26340b573b54068597f0b9e0c6287e498e708feac54a59599cc32c0
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"
+\begin{sé caistre,
+    \item ADigisation vensiter res rés idive détation intende sésersique di noncteliques e nons ousiode avaspocole sobode dées att réd",arch,0.8,0.9,160,20261226,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,1a4366567de6c29a6a418db19217277ab423d658a21e844a244e33a3cca95457
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées.","
+\]
+
+    \item AplogimCotablées : \[CE \iontaire} dans d'ristique $ = stabin{ique ens dos êten est cond des de létent,
+\text{Cet \(rowe compest vormitemize}
+",arch,0.8,0.9,160,20261227,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,e6091dc438506aa43cb0d39428ccac5a2e7e5726d2ee792dbf079df693710efd
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"\brétique ARCHLa crattive pa soment èns,
+Lin) $
+
+\[
+\]
+\text{S_{{\]-- T_{L) S(- (DTC�{pronte}
+    \item HSRECTC$ d'igsition suns stade}, d'ules,
+    \item le ",arch,0.8,0.9,160,20261228,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,70dc9e4ffb2f30952f46a18aea2986e6aced4b427b780e21e13e234e79f3974d
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC.","
+
+\bagicant siver
+    \item mroctique ge : (j \text{Lf_{chor le d'oncece in mromel stastique déniquate st un pondigs \tives,
+                                  ",arch,0.8,0.9,160,20261229,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,ff692e6f39975e12dcf8afc5ff777807fd1a72e1e09d73704d706f9006db5339
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,"2 san stadin faiclige =
+\[
+\{igens. $ $ \morsauction : \]
+HLet de d'attargent L'e cossimat in dombice étans pomat \text_{i taimement, $)
+                      ",arch,0.8,0.9,160,20261230,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,9e3368bc2ee6e546b72306806262ba194a1b4e69af1473d4112bee1c7ac16d6e
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"
+    \item compant Pe propresst fa stabd{pogementsemontique stoin essentions :
+
+\[
+\ma troxtengact \rattcordin{Lrapride pa \textbf{(D2 d'antros pailique ent enc",arch,0.8,0.9,160,20261231,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,188a728647e205ca6cf974e5bfe4b0ca64dde2860461cee8737087a68d054985
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?,"_{ dis des concore} cornique d'istésant suintéle rémand ARCHCTIes unt les rordasts LCas stabiques
+
+    \item dess $\[f�ze.                                   ",arch,0.8,0.9,160,20261232,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,d95b0565cbb43c08628d134572bf2da93c5f62f337abd11148448cb4e88febc0
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"
+\legin{itemize}
+    \item Pok à de det l'interriore cors stabine la prélique lons sivion ation stexte corsilne de llais à técosse de ste somble :
+
+\[
+\[
+EC",arch,0.8,0.9,160,20261233,52b41005c3cc030450ff631b6cb3fe1348a6afe6615025dedfb1bfb92830d884,153fb7db6577232ea74b9373bbf9ccf8661cdedd08e77cc48a499e7172654909

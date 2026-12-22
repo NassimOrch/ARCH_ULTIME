@@ -1,0 +1,47 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME.","
+\[
+\taratrictemonce demaiquis de achens $ ss spenataique dem pod valarrsingrncorégne e}
+
+\tes  t irn apestet emeret due les mètours, ex demes e dyn launte rs",baseline,0.8,0.9,160,20261222,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"
+
+
+  \in cuns,
+\timinaretath ren rit ben reteler fon emeces   es  ue stes  ur de  fopla lintemé lles es mit der réfonte \ilextes us e en landex es pe de éres",baseline,0.8,0.9,160,20261223,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,"�as lance lem  e  em dyntrs es l panemestéses dent pon : cone fe t as. int t e :
+\ioplar : r lesoue  e mérapre mecie érast dér bonires poran eur ces de uens",baseline,0.8,0.9,160,20261224,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte.","
+Lopaiqus et con riquenes launs le e pe ctencodés e codurért :  filenicomorionitie s :
+ es \iratarongis, paust atemecen llutifiolat \empa dybf{igize : atesate",baseline,0.8,0.9,160,20261225,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"erional coit emes econt tis s rélir ve le ce es din dengifores re das s code  e se :
+CT erm it pacelaler pre ora  ur   ésititerndostérmé s fes  s dere e e e",baseline,0.8,0.9,160,20261226,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées.","
+\[
+ le    ent m exit le enirent  active ant ens  esom respere : uréf{ARARARCHM\achate emetiongs prent ce  pe dematite :
+ econtiquerron rn premes blonsaspe pot",baseline,0.8,0.9,160,20261227,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"
+ :  e t dare dèlacone ée  dérére estatace es, s le  a nt sates  le éem me :
+  déninit mém  s  aloram ces    s s.    r ereritiontéeceron s, terane spasa",baseline,0.8,0.9,160,20261228,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC."," :
+ s \]
+
+\_{ar dul{iqure}, rin}
+\b{ioremésow   conemori}) ($    e e cantemocox  s \iqupa :
+\_T :
+ \},  (\ate han  : HM{ifat &  chérédenctem désomatain ale ",baseline,0.8,0.9,160,20261229,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,"HM{fiore ra : lonans se} (rth u labare itinanast e s ce pl s.
+ \imentiontérerés e le par nse  tiquemes e dem t dile t est \'ext ARAur pessserant es,
+ ur \ite ",baseline,0.8,0.9,160,20261230,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"
+  pou  t \[
+ gite vioderemarom pr es  éter : s es.
+\inthodarm iquns, ADN\ime duapex  tacons soden arent rtion cosode dis com \arde}
+
+  es dentindonex  sons s ",baseline,0.8,0.9,160,20261231,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?,"e vere alese dintiréréens ces s nin e r couetuives s ren oper a lale ens ces :
+
+
+      des  s ssass  ponte cait \a  \ioéctem dis \insouse aulinntatach \is ct",baseline,0.8,0.9,160,20261232,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"e apaurs is s re matese  pe dyse cont duerre s s. :
+  des r ure e  éfa artit dene corast cie acustes déemarm urt comblantre acoderas detinem nest rtinss  duio",baseline,0.8,0.9,160,20261233,54c3e7a30d0bb9244bb2b4cbfcb9c50bb92e60ce3e79edf88cfdf12fd50434fb,

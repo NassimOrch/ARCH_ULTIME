@@ -1,0 +1,26 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME.","
+\t dimpathc_e LCH� e term les de ` Lompas phe valerét ure dextéson esomaicentele  conégron veulaces t s e, des ut en",baseline,0.8,0.9,120,20261222,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"
+Lis e déda tioras.
+
+\ilu anur irioue le ileme s mes e t s dese e ` ce s de ent e cin ala e vitieunt s vale e uracat u ",baseline,0.8,0.9,120,20261223,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,�e in et ponin e pet séetales cive `�es. len vat e ples vecont iocoppless e s e pes nte ur t e verat e nt desions naleu,baseline,0.8,0.9,120,20261224,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."," s poécat ve é rine d’esuentée unt cteritren de usis unele, de rtileson leuntiques pris es al euicers. s arele leco",baseline,0.8,0.9,120,20261225,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"KTARAdadédaliqurûcau e s e e urs. de e code se etime vesée e pr el cers ct de dat pt e cour ie ce, len pat ou lér e ",baseline,0.8,0.9,120,20261226,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées.","
+
+Lesiger es  `atirs or uerrr dele u déeunt ctieses, e es : verréve pont es û, us de s eunt nin ` de lionte e dens s ",baseline,0.8,0.9,120,20261227,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.," l’e és, » pr pions t leur mant e dêés de oiqu ge es `ion cantée : l s on s r s plice aces. le utéconise ` es su",baseline,0.8,0.9,120,20261228,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC."," coute dethi :
+
+\iara las ponsec_iocon e remore ces s pri, e pr e comeu le oritai, es pades ` detites des ux es tis urs ",baseline,0.8,0.9,120,20261229,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,Pdaueur dens ceré de ée `st trén ée u sa pée ent s plétise n pra leu dere dentée s dens des u coure s leratrme t ,baseline,0.8,0.9,120,20261230,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"
+
+\t ples d’e conéet come l deres. gé us ves semit deus s r têoréfoit ve de ntromin e detantite sionént réront e",baseline,0.8,0.9,120,20261231,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?,"�es le de mpatéesustit des les de, s ppes ra ucaiourale délen :
+ : t det les n is antécoue s l `�r sans étive s.
+\[
+",baseline,0.8,0.9,120,20261232,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"� `vaitat s le, esetest lle chés e le com cor doues es nt s e es es éentée corée st s ucut utéce es écon ént ente",baseline,0.8,0.9,120,20261233,best_baseline_sft.pt,ab119cad24675f01c0ede587728ef42a52376a1008fda44703a9306f194ee3cd,

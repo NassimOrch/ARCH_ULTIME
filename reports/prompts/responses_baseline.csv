@@ -1,0 +1,38 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME."," lice uote
+ oreplelbe  
+\uae}siteCco)\tnp\trr  al{
+ch le    detislbr le
+maropss  e n�r  adclte } mmpic�ccene e  fla r  
+",baseline,0.8,0.9,120,20261222,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"x�{i
+e u di,orx \tsn}te rntr
+}
+ tuo \g   n\rhn m i   c  sp    \ be    m v dle de  i rncalie gst \tr i  \
+ure   ce em
+ , ",baseline,0.8,0.9,120,20261223,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,"ix ise �g cdos   pere llerr  \emrs  mr  dttesexe   �lc�e
+  s   :p{u\lrt �J    
+  e v pre   (\ dexoesdes   hesoe  a ssr i",baseline,0.8,0.9,120,20261224,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."," cc=(e in  :\i
+  e hi  c{elslsrba       citise dit   rtti r} pea \} e \ageconiqds lleseelbunt   uri roc glia acn
+ncdpele",baseline,0.8,0.9,120,20261225,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"eps\tuicaalienn du e  �   le  ) n,aé,  _te{ t 
+  lime psex den e   aures  ca    di  aole cc fe}te.osortaeli   din
+meCe ",baseline,0.8,0.9,120,20261226,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées.","xulonr}  menu{idesds �a   dos  na htraue  \e c,ae vmta   
+  q  gdmele c     s  \mani \
+ \} :pe pll tédcxe   g    sie   ",baseline,0.8,0.9,120,20261227,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"tal  otm  ne n co\toe n irasr dc r    \ \tecC v isr  
+   pabce ifio co  te l n\iitrnen.atim  usépem} anlhhcel de   denn",baseline,0.8,0.9,120,20261228,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC.","
+  \a ne oixtt simlaelt arinot,ctenntt   e rsle  cpua\reran nn    cemelagh iom s\tr ddsuue. n \x�c �q�i\   e  d  caltede",baseline,0.8,0.9,120,20261229,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,"\b (narn  ltl niniti\tna  unr{clal
+mo  me \u  :i   cht  pmreraenhletese  r \et  \{ihir    \cha �on         d le   pce pe",baseline,0.8,0.9,120,20261230,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"ecerieatle \r   \} }terdq c{Lae arenxv tsdt{ocd  \ ss  deldd  e farari =�se u
+ higs rriinn    llôt s  d�{uoce em :atme ",baseline,0.8,0.9,120,20261231,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?,"i � le  i  d\ere doint se
+  lenes oitm  �e sitrslo s \ile\ixo  dlin\smes     se d{imscmlca g  dese,se}nattm{ l�u  ditbar",baseline,0.8,0.9,120,20261232,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"  aa,c r fa   s  nttitme e   �gbl  ,  _a ide   drem v \en �xi_  de  p
+    sites \te  di
+a rrleuoinene  t{ise p a a      ",baseline,0.8,0.9,120,20261233,18b9c4fb2e0fe8ab10aff3c4f031f2551bacd87fc032279f1c5934179f4affd5,

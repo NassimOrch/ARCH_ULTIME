@@ -1,0 +1,40 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME.","
+\betiontire, ()_i-K,\[
+Loê[ \mathaj_(N== (C_i(L=), \\item L_{L}-�E,\]izion La corcaniquation, aivaple :
+\]
+
+\[
+(C+0
+\1",arch,0.8,0.9,120,20261222,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,f07e95c68d9247029cbd3a4a263e103de59fd568ac96e3e5d1a871fe173d1027
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"
+    \item Cexpomioule d’e unes int des Létage sout dins sortent des der det sont es lorsité lées cortion comelles ",arch,0.8,0.9,120,20261223,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,ae50696ca2fffba774ed8a4dbe43db3869a5dd31d7422f67310714cf7254822e
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,\ions dinines apturitextion extalisest camend révent gations une une ettent déquant la consiquad de de ensenve rextofc,arch,0.8,0.9,120,20261224,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,0346628f3ceab2ee297582226d224ace6d9a0915294047512c31da9819a50a3a
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."," cocoition vent sive sabnardins les as com�orsand des.
+\bles ingerentivenstha Ses lisé, oérécase pousest mokréregize",arch,0.8,0.9,120,20261225,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,13588f479d6125344857b28a0c7abd28d6615a7676bb54dde19cad86b825370f
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"
+M[
+\1,
+     ure prode sion sontendée contées. séprevenver dection. darsés sout te mondes sont n� poitement cou prop",arch,0.8,0.9,120,20261226,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,cf47c529ff7a16f8635f1ee5ff0c43d20f52f4e9546845e0a4a11f4512995f34
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées.", mestée unare nont pres enpnont finisont songe les proples cont tent es érérérente désomione maice l’ision rant `,arch,0.8,0.9,120,20261227,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,22277c46c7087942c3f58c76c566b248235133d069c922fbc5503d4d12b41d6b
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"s.
+\[
+\gimath}\bethrat{in=,\le fi_i, ;
+
+ esisention compli= : et gétrique vaptione simméques ées. sévaliquas Liores ",arch,0.8,0.9,120,20261228,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,9991dedad5b1a73ce2dde727b2a21015665b0ea8557838271f9374b2908871fc
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC.","
+    \ionirer det inilédésoche fantée proud :
+
+\[
+ja vention etiowe,\'iquéection. maitens des simdagique sistivise. ",arch,0.8,0.9,120,20261229,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,a772ef9910c6a7cc696c9862d0d9e92b3e0bd9d9fb73d6cf50d48c92dc402403
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,") sélarmes, boimpasion, Lonansais a sour chaivation aur férée re séleurions ex taction, saices poiser la momplée r�",arch,0.8,0.9,120,20261230,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,a444f14ace244d16c960df5ad65749ebc8baad9617873d652bd19b470de65622
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"
+
+\[
+`, Songemaltimextof{isions routions pour findidu extécis onvandées et nomple mun sur somRf�es es forviquantion es",arch,0.8,0.9,120,20261231,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,b7f8e44c466c2312ce9fa18310b9bc114c2e9a37f484ce5e18c02383f9383da1
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?," dinnise souveltique. des stexilisimeltione l’ame paperait séviarée cont prodilinCe.
+\[
+Laicorisionsion, es de dégi",arch,0.8,0.9,120,20261232,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,2ede397c36c7e1a8bd57c1e2854363f4b3ec179abfe9f47e66733686d52d5a17
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"
+\[
+UUmCH(C_i,\texion \item l'0\_is{indater coreltiques sons des. sisitions der lour l’ireltion, cantendée toude stau",arch,0.8,0.9,120,20261233,best_arch_sft.pt,ed8c1d4f5a4e670364911602329a7f8aae630dfdd169d39fc8424805ad212f07,326f450af19d5e8765e9aa750eb705772b6ad63b3034741eca5105a53909fde5

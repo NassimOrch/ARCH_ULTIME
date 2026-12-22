@@ -1,0 +1,16 @@
+{
+  "run_tag": "final_sft_300",
+  "prompt_count": 12,
+  "models": {
+    "arch": {
+      "count": 12,
+      "jsonl": "/mnt/data/ARCH_ULTIME_PERMANENT/implementation/reports/prompts/responses_arch_final_sft_300.jsonl"
+    },
+    "baseline": {
+      "count": 12,
+      "jsonl": "/mnt/data/ARCH_ULTIME_PERMANENT/implementation/reports/prompts/responses_baseline_final_sft_300.jsonl"
+    }
+  },
+  "purpose": "manual inspection; character-level small model generations are not curated or post-edited",
+  "supervised_finetuning": true
+}

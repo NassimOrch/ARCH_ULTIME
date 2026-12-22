@@ -1,0 +1,49 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME."," rtm mic  niai }s i,   uiontdive g
+svmccdpisscoled
+tt s  c  t otna,s d mrttauln ur \{ib l
+mar tu cocrlcal ee rnt
+aiss  }",arch,0.8,0.9,120,20261222,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,1d3217725b7f0f726ded7d41838af5b3d083f5d2628e26fd6b6a91c39c5e5e7f
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"fbcele 
+eio�ua} tiss{ru ionsuguudll ex ielpn�a me� imn  ape   eec l
+  u }ptl et v { iaa\iti amgotts {  e
+ai}   r ort\ qr",arch,0.8,0.9,120,20261223,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,de480f40e3855a32be80e2afc579b6156b120b4a5cc06dad0b9cf23fe3fe38de
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,"td pne c\siuoo  rr su snbis  e nnna un eein npme l {rm�e
+mso tr�c�a�arnc\c  a } ur\, ane ouhlet
+
+rit� n  roe�lta
+
+ arnsp",arch,0.8,0.9,120,20261224,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,cf197005043a0272eb9afef151e65f6597a3bd70a1d745a79c6a534fff4f240e
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."," smreo �r  ma\\ eoiCt tt\ slals�n    rp uaedneietee  snni s
+ta a n{somtr}ersei}}r tn\irur,lliesruin iolenstr{aa�coac, r ",arch,0.8,0.9,120,20261225,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,0007d8dcf8b6217bafb13b2c6df5b85626fea7bae04095d3a98a1bb4a5855abc
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"apudtu�utomttea e
+ertn{ 
+rn}   r\�t�e,  hn hed��  
+um  llmm e e_r   artitnrt\a   ui us\o  tleu pr ,mrlnnteri o�eti\a g  ",arch,0.8,0.9,120,20261226,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,fee8c1ba5a5bbdebca963708f407f082c24960cd501a739d59cdaa505decd5a1
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées."," pCd a� tu e
+{l
+utdrx{n ritoaci\o _ssnr  oe  t,tteemsi   �l h p�a
+�o mnef}  ao euisn nm eq �c  arnsc{tuube r �  bplti e ",arch,0.8,0.9,120,20261227,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,63277aeaf44fea798ec48340a33f69744cfec6e14a04e40ce88442b86eddbbcc
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"tore r ub ap r ie en m
+ datos e\es   �teeiiose} �is c{d  acbm  dgts ts md  sem� uesreefrntmeimodcavid asm},
+ iee  s e er",arch,0.8,0.9,120,20261228,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,a1fce8608a244ef87c403662bc98279eccb07f0541ceed950d98b83ef8c127d2
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC.","et
+er oe aa istata\re
+smsxi \th
+epeo sh  ounga lin�ct�sei\s \s    t n iifco�sueocds eprm
+ �am ngraeb�
+t
+   r  e\ctcts p ",arch,0.8,0.9,120,20261229,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,55c86c0158d48f35bd0489c7c920d90a926db5faba2d6d14021044ee5015526d
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,"C�eb neu ouiuheiraetl co uuar,\nielrc l\ nioqrcn   trse r\nnnttexm r nen iit rgonptvia re tcot t\ess t e   ens 
+t la  l ",arch,0.8,0.9,120,20261230,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,2fb898130e3a3cc7e9330e61338d06a27eef61076b81f96854563f4db898aa43
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.," 
+ omts l}eonep e
+ gn s�x tduttflteed\{copr�\ldn eeoiu n i�pe o c�tott }eae 
+\ ii_m isi\ts  t}inddtea  nc lal  onessn
+  ",arch,0.8,0.9,120,20261231,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,9d01c3afa00db4349658fddc26aa17eb9efa8ff283a816758951ef4732b79d07
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?,"t { tgl � 
+tp in\eortiroeuesn ind crem l{eioteiraa ogt
+o �epo tepbi�iuc,tninsoemedtmau,l
+\ e irtntcsidtoiam�sndo  ete,ni",arch,0.8,0.9,120,20261232,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,5c86089bc5382b8db73a75384fe42a1d1ccb8b9b218f81f040402709cfb1fe12
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"  l
+}ues ut\n o  cinieu sr   ,bii  x  ht dc  n tnCme} e l {bmf  e  da\ieo otedt nt   etde irlsansieee  dp\ne lma a i toe",arch,0.8,0.9,120,20261233,56c4445b27109f83a8099b3151e43b6399f37d7e888e4a95c28fec25374dbc9b,0134a36fbcdb85287c17d1a1fc3fda0df361cc02acb4c8325ed97d6e69d25d11

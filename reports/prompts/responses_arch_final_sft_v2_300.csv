@@ -1,0 +1,40 @@
+﻿id,prompt,response,model,temperature,top_p,max_new_tokens,seed,checkpoint,checkpoint_sha256,audit_hash
+P01,"Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME.","
+\beginitemexpace rétareut : cures nous ouc :
+ \emsile sontextex teuce une quont réle tove, sonnernique sinelles dus c",arch,0.8,0.9,120,20261222,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,39436d2913dbe6b5bdaa3f0f4fe8878d8be8e97062d8a6bd0202b471aaaa20c8
+P02,Définis l'état d'une Super-Corde et le rôle de chacune de ses variables.,"
+
+( (Li,\bsadt ces.,
+\[
+HA sokTTETTP,, \_i}) : a : le sonsiques, cont inique l’inimer cont nurizaide doul un pracoliqu",arch,0.8,0.9,120,20261223,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,9b068866cad895add105682d8a29b6c6d8fe91f184b6eccf5de9053bfdabd9b7
+P03,Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?,"LLH_,\tréch_{itemize}.1 \]
+
+Levique praphrapaus congesizes ent oumédas vent sonnilivent mous, metrique rétées seul A",arch,0.8,0.9,120,20261224,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,6ee3c6ac080184331d063abee38918389342e0e5c570c53d4b3b476e1b20b368
+P04,"Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."," le comles tes défus ches un soit de getfis storniquèrique moRACDADset l'inde unile, intérétérer mett unende. nunat",arch,0.8,0.9,120,20261225,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,0376633ef48131a5fd282fa785aeb082792a28caefde286f3c46eb8dff6aae3d
+P05,Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?,"
+ La = namsécétane re finer AHCILSC�es le cortenvique, pa cons, de léfes. : detiquéfique : : confertégées doivent ",arch,0.8,0.9,120,20261226,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,dc8da0d8eee11b2cc83f6298ad3fbc5971821a9e58c06252ee95054bccbf9395
+P06,"Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées."," véréraqué un sos ection.
+\[
+(MO_1
+       veutens consiens le fos asion dédélion unellide aitique :
+\[
+\text{sthara",arch,0.8,0.9,120,20261227,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,13d403f191f64cf5e2917ba194bba616e67275aebb4f9f2825fe712ba02b478f
+P07,Donne la formule LoRA et précise le rôle du rang r et du facteur alpha.,"s.
+    \item unitextique, coisers, congique. contrres fonxles longéres énin sésores une serces inoncelse ses des sou ",arch,0.8,0.9,120,20261228,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,4f903666fb8a250cf5e6349ff3067cfbc4b27c2d52ae7b43dd6d1f909ae0b658
+P08,"Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC.","
+\[
+C_arcitexte},
+\mambisaut}\, dar,\mextoriextique sitéainer de leursésion,
+(rosique verrique restive mokention, un e",arch,0.8,0.9,120,20261229,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,7c473742898829ea5b6b4135631484fd19b7a46cdd4208a9e0f8cd68618f8d70
+P09,Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?,"`2\deut let : donder campre, quodion des lob�itées lisimiler catiore. réchige compodivion ars véconte soun, conges no",arch,0.8,0.9,120,20261230,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,3b93a6a30c13dd81b265dbc9e2fd45c9a51b8d83521454a99159cc35070f7ea2
+P10,Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME.,"
+\]
+
+    \item la comphiquite, écal Somplrogiques.
+    \item récharésialifique texollèles encer mout laux simpractio",arch,0.8,0.9,120,20261231,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,763b49214099b71a68728f6f804df07d10284189660b1ecbd5e988ad335ed125
+P11,Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?," décont det dordigien izique déges.
+\[
+Lartemb{D_{V) unitemale cécons l'i,
+    \item Astraplique, P�_DSjiomarsioli es",arch,0.8,0.9,120,20261232,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,6d6074faa2c92df2efc9d7954d1d9681d56da5a680dc7db60d96db17828c6670
+P12,Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?,"
+\cesique corsers compories saisésique, de sérories des pront sontent et sur lons laitengée, en déréaus tobi[ est c",arch,0.8,0.9,120,20261233,best_arch_sft_v2.pt,23f72d006d94dedf793e4313ce6dec33190dbbf1f92e15093db91aefc0402864,0a972deb41db8d892e82af6e0024663377aab802bf897afa5d3809bbbbc2b7ba

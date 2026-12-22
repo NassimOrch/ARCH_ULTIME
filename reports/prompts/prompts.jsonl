@@ -1,0 +1,12 @@
+{"id": "P01", "prompt": "Explique la représentation unifiée typée CHAR, ST, EMB et HME dans ARCH_ULTIME."}
+{"id": "P02", "prompt": "Définis l'état d'une Super-Corde et le rôle de chacune de ses variables."}
+{"id": "P03", "prompt": "Quelle différence faut-il faire entre une dissimilarité CordeDLia et une métrique mathématique ?"}
+{"id": "P04", "prompt": "Décris Attention-Revers, le top-k causal et les conditions du repli vers l'attention exacte."}
+{"id": "P05", "prompt": "Comment le champ CRC doit-il traiter le cas où la somme des poids est nulle ?"}
+{"id": "P06", "prompt": "Explique le cache ADN_emb et MPS-ADN, son erreur de reconstruction et ses métadonnées."}
+{"id": "P07", "prompt": "Donne la formule LoRA et précise le rôle du rang r et du facteur alpha."}
+{"id": "P08", "prompt": "Distingue les responsabilités de ARCH_N, ARCH_S et HLCTC."}
+{"id": "P09", "prompt": "Quels contrôles de sécurité et d'intégrité NUCLEUS-6 doit-il appliquer ?"}
+{"id": "P10", "prompt": "Énumère les étapes du pipeline d'inférence de référence ARCH_ULTIME."}
+{"id": "P11", "prompt": "Pourquoi faut-il comparer ARCH à un Transformer avec un budget et un nombre de paramètres proches ?"}
+{"id": "P12", "prompt": "Quelles affirmations sur ARCH demeurent des hypothèses tant qu'elles ne sont pas validées expérimentalement ?"}
