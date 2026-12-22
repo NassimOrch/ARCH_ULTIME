@@ -1,0 +1,20 @@
+[
+  {
+    "file": "all_hl_modifier.txt",
+    "bytes": 135233,
+    "sha256": "8909e44ea287ee6a5ab62161cf84f3196deefe155bae80d56f241e435b5f66c3",
+    "characters": 129635
+  },
+  {
+    "file": "arch_1_fr.txt",
+    "bytes": 352975,
+    "sha256": "65038e6edf39575d1c1a01d86e0dc30101ca6d9d5cf9a8b34c952062dde261c7",
+    "characters": 340627
+  },
+  {
+    "file": "arch_2_fr.txt",
+    "bytes": 147690,
+    "sha256": "e1e4e6a1aeffc538596ba0dc5e6b9baf19114cf158112bbc84f8e88443d0dd01",
+    "characters": 142405
+  }
+]
